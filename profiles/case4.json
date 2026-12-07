@@ -1,0 +1,9 @@
+{
+  "age": 30,
+  "gender": "male",
+  "profession": "business",
+  "income": 800000,
+  "investment": 1000000,
+  "location": "Dhaka",
+  "has_tin": true
+}

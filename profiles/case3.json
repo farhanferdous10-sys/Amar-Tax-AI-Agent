@@ -1,0 +1,9 @@
+{
+  "age": 45,
+  "gender": "male",
+  "profession": "salaried",
+  "income": 300000,
+  "location": "Rangpur",
+  "claims_required": true,
+  "has_tin": true
+}

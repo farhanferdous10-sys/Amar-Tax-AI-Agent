@@ -1,0 +1,16 @@
+test_api_fallback (test_amar_tax.TaxTests.test_api_fallback) ... ok
+test_below_threshold (test_amar_tax.TaxTests.test_below_threshold) ... ok
+test_example (test_amar_tax.TaxTests.test_example) ... ok
+test_investment_exceeds_income (test_amar_tax.TaxTests.test_investment_exceeds_income) ... ok
+test_minimum_tax_floor (test_amar_tax.TaxTests.test_minimum_tax_floor) ... ok
+test_minor (test_amar_tax.TaxTests.test_minor) ... ok
+test_negative_income (test_amar_tax.TaxTests.test_negative_income) ... ok
+test_rebate_cap (test_amar_tax.TaxTests.test_rebate_cap) ... ok
+test_reviewer_detects_bad_tax (test_amar_tax.TaxTests.test_reviewer_detects_bad_tax) ... ok
+test_special_categories (test_amar_tax.TaxTests.test_special_categories) ... ok
+test_threshold_equal (test_amar_tax.TaxTests.test_threshold_equal) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.005s
+
+OK

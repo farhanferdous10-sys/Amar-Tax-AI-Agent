@@ -1,0 +1,13 @@
+{
+  "age": 34,
+  "gender": "female",
+  "profession": "software engineer",
+  "income": 1500000,
+  "investment": 200000,
+  "location": "Dhaka",
+  "has_tin": true,
+  "income_sources": [
+    "salaried",
+    "freelancer"
+  ]
+}
