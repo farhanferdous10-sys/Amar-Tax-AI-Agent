@@ -94,6 +94,3 @@ The remote mirror must be identical to `tax_db.json`; an unreachable, malformed 
 | 5 | Negative income; payable tax withheld; Flagged |
 | 6 | Senior 65+, gross 500; net 4,000 due to minimum tax; Passed |
 
-`reports/unit_tests.txt` records 11 automated tests, including audit tampering and remote fallback. `reports/` holds real offline Markdown output, and `screenshots/` contains browser screenshots rendered from those outputs. The CrewAI integration is provided but not executed in the generation environment because the package/API credentials were unavailable.
-
-Reference: CrewAI task documentation: https://docs.crewai.com/en/concepts/tasks and tools documentation: https://docs.crewai.com/en/learn/create-custom-tools.
